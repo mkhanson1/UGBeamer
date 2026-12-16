@@ -2,7 +2,7 @@
 
 An independently developed, unofficial LaTeX Beamer theme inspired by the University of Ghana institutional PowerPoint presentation design.
 
-**Maintainer:** Michael Kofi Hanson | **Version:** 0.4.1 Lite
+**Maintainer:** Michael Kofi Hanson | **Version:** 0.4.2 Lite
 
 ## Quick start
 Download the repository ZIP, upload it as a new Overleaf project, select `main.tex` and compile with pdfLaTeX. The original branded Lite edition was successfully tested by the maintainer on Overleaf Free; the public asset-free edition has also passed a local pdfLaTeX and BibTeX build (12 slides, resolved citation and bibliography). The public edition has not yet been tested on Overleaf Free.
