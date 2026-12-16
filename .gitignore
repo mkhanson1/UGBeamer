@@ -1,0 +1,42 @@
+
+# UGBeamer
+# LaTeX temporary and compilation files
+
+*.aux
+*.log
+*.out
+*.toc
+*.nav
+*.snm
+*.vrb
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex.gz(busy)
+*.dvi
+*.xdv
+
+# Bibliography-generated files
+
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+
+# Editor temporary files
+
+*.bak
+*.tmp
+*.swp
+*~
+
+# Operating system files
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local build directories
+
+build/
+out/
