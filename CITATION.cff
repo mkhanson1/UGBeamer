@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this metadata."
+title: "UGBeamer: University of Ghana Beamer Presentation Theme"
+authors:
+  - family-names: Hanson
+    given-names: Michael Kofi
+version: 0.4.1
+repository-code: "https://github.com/mkhanson1/UGBeamer"
+license: LPPL-1.3c
+type: software

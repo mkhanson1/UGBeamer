@@ -1,0 +1,21 @@
+# UGBeamer
+
+An independently developed, unofficial LaTeX Beamer theme inspired by the University of Ghana institutional PowerPoint presentation design.
+
+**Maintainer:** Michael Kofi Hanson | **Version:** 0.4.1 Lite
+
+## Quick start
+Download the repository ZIP, upload it as a new Overleaf project, select `main.tex` and compile with pdfLaTeX. The original branded Lite edition was successfully tested by the maintainer on Overleaf Free; the public asset-free edition has also passed a local pdfLaTeX and BibTeX build (12 slides, resolved citation and bibliography). The public edition has not yet been tested on Overleaf Free.
+
+For desktop LaTeX, install TeX Live or MiKTeX with Beamer, TikZ, Latin Modern, booktabs and natbib. Run `latexmk -pdf main.tex`, or run pdfLaTeX, BibTeX on `main`, then pdfLaTeX twice.
+
+Edit title, subtitle, author, institute, department and date in `main.tex`. Use `\UGclosing` for the closing frame. The demonstration includes 12 slides, equations, columns, a table, a graph and author–year citations. Numerical examples are fictional. Add references in `references.bib`. To customise fonts, change the font packages in the preamble after loading the theme; check slide layout after changes.
+
+## Branding and attribution
+The institutional PowerPoint design is the visual reference. University crest and wordmark are not distributed here and are not covered by the code licence. Authorised users may place their own approved `ug-crest.png` and `ug-wordmark.png` in `assets/`. The theme compiles with text placeholders when those files are absent. No endorsement by the University of Ghana is claimed.
+
+## Citation and contributions
+Use GitHub's Cite this repository feature or the metadata in `CITATION.cff`. Report reproducible issues with your compiler, minimal example and log. Contributions should preserve the lightweight default and respect institutional asset rights.
+
+## Licence
+Source code and example files: LPPL 1.3c or later. See LICENSE. Third-party packages and institutional marks retain their own terms.

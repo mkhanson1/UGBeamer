@@ -1,0 +1,87 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{beamerthemeUG}[2026/10/17 University of Ghana Beamer theme v0.4.1 Lite]
+\RequirePackage{tikz}
+\RequirePackage{graphicx}
+\definecolor{UGNavy}{HTML}{08085C}
+\definecolor{UGGold}{HTML}{BC924D}
+\definecolor{UGText}{HTML}{20243A}
+\setbeamercolor{normal text}{fg=UGText,bg=white}
+\setbeamercolor{frametitle}{fg=white,bg=UGNavy}
+\setbeamercolor{structure}{fg=UGNavy}
+\setbeamercolor{block title}{fg=white,bg=UGNavy}
+\setbeamercolor{block body}{fg=UGText,bg=UGNavy!5}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}{\color{UGGold}$\blacktriangleright$}
+\setbeamertemplate{itemize subitem}{\color{UGGold}$\bullet$}
+\setbeamersize{text margin left=0.75cm,text margin right=0.75cm}
+% Department metadata (not a standard Beamer field)
+\newcommand{\UGdepartment}{}
+\newcommand{\department}[1]{\gdef\UGdepartment{#1}}
+\newcommand{\insertdepartment}{\UGdepartment}
+% Header on regular slides: gold strip is in normal vertical flow,
+% not in an overlay; therefore there is no gap after the navy banner.
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamertemplate{frametitle}{%
+ \nointerlineskip%
+ \begin{beamercolorbox}[wd=\paperwidth,ht=1.38cm,dp=0.12cm,leftskip=0.76cm,rightskip=0.5cm]{frametitle}%
+ \vbox to 1.12cm{\vfil\usebeamerfont{frametitle}\insertframetitle\vfil}%
+ \end{beamercolorbox}%
+ \nointerlineskip%
+ {\color{UGGold}\rule{\paperwidth}{0.07cm}}%
+ \par\nointerlineskip%
+}
+% Footer on regular slides; title page uses [plain]
+\setbeamertemplate{footline}{%
+ \begin{tikzpicture}[remember picture,overlay]
+  \node[anchor=south east,inner sep=0pt] at ([xshift=-0.27cm,yshift=0.14cm]current page.south east)
+   {\IfFileExists{assets/ug-wordmark.png}{\includegraphics[width=2.55cm]{assets/ug-wordmark.png}}{\textcolor{UGNavy}{\tiny UNIVERSITY OF GHANA}}};
+  \node[anchor=south,inner sep=0pt,font=\tiny,text=UGNavy] at ([yshift=0.19cm]current page.south)
+   {\insertframenumber};
+ \end{tikzpicture}%
+ \vspace{0.46cm}%
+}
+% Title page: fixed navy top, gold rule, structured white bottom.
+% All text is contained in a single bounded minipage to avoid collisions.
+\setbeamertemplate{title page}{%
+ \begin{tikzpicture}[remember picture,overlay]
+  \fill[UGNavy] (current page.north west) rectangle ([yshift=-5.05cm]current page.north east);
+  \fill[UGGold] ([yshift=-5.05cm]current page.north west) rectangle ([yshift=-5.13cm]current page.north east);
+  % Unified title, subtitle, author and date stack in the navy panel.
+  % Using a single node avoids independently positioned text collisions.
+  \node[anchor=center,inner sep=0pt,text=white,align=center]
+   at ([yshift=-2.48cm]current page.north)
+   {\begin{minipage}{11.6cm}\centering
+      {\bfseries\Large\inserttitle\par}
+      \vspace{0.24cm}
+      {\normalsize\insertsubtitle\par}
+      \vspace{0.38cm}
+      {\normalsize\bfseries\insertauthor\par}
+      \vspace{0.12cm}
+      {\small\insertdate\par}
+    \end{minipage}};
+  % Crest occupies a dedicated column
+  \node[anchor=west,inner sep=0pt]
+   at ([xshift=0.8cm,yshift=1.08cm]current page.south west)
+   {\IfFileExists{assets/ug-crest.png}{\includegraphics[width=1.35cm,height=1.58cm,keepaspectratio]{assets/ug-crest.png}}{\fbox{\parbox[c][1.35cm][c]{1.1cm}{\centering\tiny Crest}}}};
+  % All metadata occupies a separate text column
+  \node[anchor=west,inner sep=0pt,text=UGNavy]
+   at ([xshift=2.45cm,yshift=1.04cm]current page.south west)
+   {\begin{minipage}{10.0cm}\raggedright
+    {\fontsize{18}{20}\selectfont\bfseries UNIVERSITY OF GHANA}\par\vspace{0.10cm}
+    {\footnotesize\insertinstitute}\par
+    {\footnotesize\bfseries\insertdepartment}\par
+   \end{minipage}};
+ \end{tikzpicture}%
+}
+% Closing slide
+\newcommand{\UGclosing}{%
+ \begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+   \fill[UGNavy] (current page.north west) rectangle ([yshift=-1.57cm]current page.north east);
+   \fill[UGGold] ([yshift=-1.57cm]current page.north west) rectangle ([yshift=-1.64cm]current page.north east);
+   \node[font=\Huge\bfseries,text=UGNavy] at ([yshift=-0.15cm]current page.center) {THANK YOU};
+   \node[anchor=south east,inner sep=0pt] at ([xshift=-0.27cm,yshift=0.14cm]current page.south east)
+    {\IfFileExists{assets/ug-wordmark.png}{\includegraphics[width=2.55cm]{assets/ug-wordmark.png}}{\textcolor{UGNavy}{\tiny UNIVERSITY OF GHANA}}};
+  \end{tikzpicture}
+ \end{frame}%
+}
