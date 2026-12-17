@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.3 — Zenodo archival release
+- Consolidated citation metadata, ORCID, affiliation and documentation.
+- Synchronised release and theme version identifiers.
+- Prepared a new release for automated Zenodo archival; DOI pending.
+- No changes to slide design or compilation dependencies.
+
 ## [0.4.2] - Academic Metadata and Archival Release
 
 ### Added
