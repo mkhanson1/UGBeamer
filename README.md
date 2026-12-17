@@ -1,8 +1,13 @@
 # UGBeamer
 
+![Version](https://img.shields.io/badge/version-0.4.3-blue)
+[![License](https://img.shields.io/badge/license-LPPL_1.3c-green)](https://www.latex-project.org/lppl/)
+![LaTeX](https://img.shields.io/badge/LaTeX-Beamer-008080)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8548--583X-A6CE39)](https://orcid.org/0009-0005-8548-583X)
+
 An independently developed, unofficial LaTeX Beamer theme inspired by the University of Ghana institutional PowerPoint presentation design.
 
-**Maintainer:** Michael Kofi Hanson | **Version:** 0.4.2 Lite
+**Maintainer:** Michael Kofi Hanson | **Version:** 0.4.3 Lite
 
 ## Quick start
 Download the repository ZIP, upload it as a new Overleaf project, select `main.tex` and compile with pdfLaTeX. The original branded Lite edition was successfully tested by the maintainer on Overleaf Free; the public asset-free edition has also passed a local pdfLaTeX and BibTeX build (12 slides, resolved citation and bibliography). The public edition has not yet been tested on Overleaf Free.
@@ -15,14 +20,8 @@ Edit title, subtitle, author, institute, department and date in `main.tex`. Use 
 The institutional PowerPoint design is the visual reference. University crest and wordmark are not distributed here and are not covered by the code licence. Authorised users may place their own approved `ug-crest.png` and `ug-wordmark.png` in `assets/`. The theme compiles with text placeholders when those files are absent. No endorsement by the University of Ghana is claimed.
 
 ## Citation and contributions
+The v0.4.3 release is intended for Zenodo archival. A DOI will be added after registration is verified.
 Use GitHub's Cite this repository feature or the metadata in `CITATION.cff`. Report reproducible issues with your compiler, minimal example and log. Contributions should preserve the lightweight default and respect institutional asset rights.
 
 ## Licence
 Source code and example files: LPPL 1.3c or later. See LICENSE. Third-party packages and institutional marks retain their own terms.
-
-
-![Version](https://img.shields.io/badge/version-0.4.2-blue)
-[![License](https://img.shields.io/badge/license-LPPL_1.3c-green)](https://www.latex-project.org/lppl/)
-![LaTeX](https://img.shields.io/badge/LaTeX-Beamer-008080)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8548--583X-A6CE39)](https://orcid.org/0009-0005-8548-583X)
-
