@@ -19,3 +19,10 @@ Use GitHub's Cite this repository feature or the metadata in `CITATION.cff`. Rep
 
 ## Licence
 Source code and example files: LPPL 1.3c or later. See LICENSE. Third-party packages and institutional marks retain their own terms.
+
+
+![Version](https://img.shields.io/badge/version-0.4.2-blue)
+[![License](https://img.shields.io/badge/license-LPPL_1.3c-green)](https://www.latex-project.org/lppl/)
+![LaTeX](https://img.shields.io/badge/LaTeX-Beamer-008080)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8548--583X-A6CE39)](https://orcid.org/0009-0005-8548-583X)
+
