@@ -9,6 +9,7 @@ authors:
   - family-names: Hanson
     given-names: Michael Kofi
     affiliation: "Department of Economics, University of Ghana"
+    orcid: "https://orcid.org/0009-0005-8548-583X"
 
 version: "0.4.2"
 
@@ -18,16 +19,21 @@ license: LPPL-1.3c-or-later
 
 repository-code: "https://github.com/mkhanson1/UGBeamer"
 
+url: "https://github.com/mkhanson1/UGBeamer"
+
 abstract: >
-  UGBeamer is an independently developed, lightweight
-  LaTeX Beamer presentation theme inspired by the
-  University of Ghana's institutional presentation design.
-  It supports academic presentations, research seminars,
-  lectures and postgraduate defences. The theme includes
-  reusable slide layouts, mathematical equations, tables,
-  figures and bibliographic citations. It is an unofficial
-  implementation, with institutional branding assets
-  excluded from the public distribution.
+  UGBeamer is an independently developed, lightweight,
+  open-source LaTeX Beamer presentation theme inspired by
+  the University of Ghana's institutional PowerPoint
+  presentation design. It provides reusable slide layouts
+  for academic presentations, research seminars, lectures,
+  postgraduate defences and conferences. The theme supports
+  mathematical equations, tables, figures, conceptual
+  diagrams and bibliographic citations. Its lightweight
+  implementation is designed for Overleaf and desktop LaTeX
+  environments. UGBeamer is an unofficial implementation,
+  with institutional branding assets excluded from the
+  public distribution pending appropriate authorisation.
 
 keywords:
   - LaTeX
