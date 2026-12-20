@@ -1,5 +1,6 @@
 # UGBeamer
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25425663.svg)](https://doi.org/10.5281/zenodo.25425663)
 ![Version](https://img.shields.io/badge/version-0.4.3-blue)
 [![License](https://img.shields.io/badge/license-LPPL_1.3c-green)](https://www.latex-project.org/lppl/)
 ![LaTeX](https://img.shields.io/badge/LaTeX-Beamer-008080)
